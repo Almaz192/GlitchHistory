@@ -1,0 +1,49 @@
+{
+"words": [
+{
+"w": "Like",
+"start": 0.0,
+"end": 0.18
+},
+{
+"w": "if",
+"start": 0.18,
+"end": 0.58
+},
+{
+"w": "you",
+"start": 0.58,
+"end": 0.74
+},
+{
+"w": "would",
+"start": 0.74,
+"end": 0.88
+},
+{
+"w": "have",
+"start": 0.88,
+"end": 0.96
+},
+{
+"w": "kept",
+"start": 0.96,
+"end": 1.22
+},
+{
+"w": "it",
+"start": 1.22,
+"end": 1.5
+},
+{
+"w": "and",
+"start": 1.5,
+"end": 2.02
+},
+{
+"w": "subscribe.",
+"start": 2.02,
+"end": 2.38
+}
+]
+}

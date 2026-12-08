@@ -1,0 +1,282 @@
+{
+ "fps": 30,
+ "font": "Montserrat Black",
+ "size": 64,
+ "groups": [
+  {
+   "text": "Only two atomic bombs",
+   "f0": 0,
+   "f1": 36
+  },
+  {
+   "text": "have ever been used in war,",
+   "f0": 36,
+   "f1": 95
+  },
+  {
+   "text": "and only one man",
+   "f0": 95,
+   "f1": 120
+  },
+  {
+   "text": "is officially known",
+   "f0": 120,
+   "f1": 150
+  },
+  {
+   "text": "to have survived",
+   "f0": 150,
+   "f1": 168
+  },
+  {
+   "text": "both of them",
+   "f0": 168,
+   "f1": 194
+  },
+  {
+   "text": "In the summer",
+   "f0": 207,
+   "f1": 217
+  },
+  {
+   "text": "of nineteen forty-five,",
+   "f0": 217,
+   "f1": 244
+  },
+  {
+   "text": "he was a young",
+   "f0": 261,
+   "f1": 277
+  },
+  {
+   "text": "ship engineer",
+   "f0": 277,
+   "f1": 295
+  },
+  {
+   "text": "from Nagasaki,",
+   "f0": 295,
+   "f1": 319
+  },
+  {
+   "text": "on the last day",
+   "f0": 319,
+   "f1": 353
+  },
+  {
+   "text": "of a work trip",
+   "f0": 353,
+   "f1": 372
+  },
+  {
+   "text": "in Hiroshima",
+   "f0": 372,
+   "f1": 384
+  },
+  {
+   "text": "He was walking",
+   "f0": 398,
+   "f1": 411
+  },
+  {
+   "text": "to the train station",
+   "f0": 411,
+   "f1": 437
+  },
+  {
+   "text": "when he realized",
+   "f0": 437,
+   "f1": 462
+  },
+  {
+   "text": "he had forgotten",
+   "f0": 462,
+   "f1": 484
+  },
+  {
+   "text": "his name stamp,",
+   "f0": 484,
+   "f1": 517
+  },
+  {
+   "text": "the one Japanese",
+   "f0": 517,
+   "f1": 530
+  },
+  {
+   "text": "workers used",
+   "f0": 530,
+   "f1": 555
+  },
+  {
+   "text": "instead of a signature,",
+   "f0": 555,
+   "f1": 583
+  },
+  {
+   "text": "so he turned back,",
+   "f0": 595,
+   "f1": 624
+  },
+  {
+   "text": "and the sky flashed white",
+   "f0": 624,
+   "f1": 694
+  },
+  {
+   "text": "The bomb went off",
+   "f0": 694,
+   "f1": 713
+  },
+  {
+   "text": "three kilometers away,",
+   "f0": 713,
+   "f1": 759
+  },
+  {
+   "text": "knocked him down",
+   "f0": 759,
+   "f1": 776
+  },
+  {
+   "text": "and burned the left side",
+   "f0": 776,
+   "f1": 812
+  },
+  {
+   "text": "of his body,",
+   "f0": 812,
+   "f1": 834
+  },
+  {
+   "text": "but he was alive",
+   "f0": 834,
+   "f1": 863
+  },
+  {
+   "text": "The next day",
+   "f0": 863,
+   "f1": 884
+  },
+  {
+   "text": "he took the train",
+   "f0": 884,
+   "f1": 904
+  },
+  {
+   "text": "home to Nagasaki,",
+   "f0": 904,
+   "f1": 932
+  },
+  {
+   "text": "and on August ninth,",
+   "f0": 946,
+   "f1": 981
+  },
+  {
+   "text": "covered in bandages,",
+   "f0": 981,
+   "f1": 1016
+  },
+  {
+   "text": "he went back to work",
+   "f0": 1016,
+   "f1": 1047
+  },
+  {
+   "text": "He was telling his boss",
+   "f0": 1047,
+   "f1": 1072
+  },
+  {
+   "text": "that one bomb",
+   "f0": 1072,
+   "f1": 1099
+  },
+  {
+   "text": "had destroyed a whole city,",
+   "f0": 1099,
+   "f1": 1152
+  },
+  {
+   "text": "and his boss said",
+   "f0": 1152,
+   "f1": 1174
+  },
+  {
+   "text": "he was crazy,",
+   "f0": 1174,
+   "f1": 1190
+  },
+  {
+   "text": "when the window",
+   "f0": 1190,
+   "f1": 1216
+  },
+  {
+   "text": "flashed white again",
+   "f0": 1216,
+   "f1": 1264
+  },
+  {
+   "text": "The second bomb",
+   "f0": 1264,
+   "f1": 1284
+  },
+  {
+   "text": "hit Nagasaki,",
+   "f0": 1284,
+   "f1": 1308
+  },
+  {
+   "text": "again three",
+   "f0": 1320,
+   "f1": 1339
+  },
+  {
+   "text": "kilometers away,",
+   "f0": 1339,
+   "f1": 1369
+  },
+  {
+   "text": "and again, he survived",
+   "f0": 1369,
+   "f1": 1432
+  },
+  {
+   "text": "One forgotten stamp",
+   "f0": 1432,
+   "f1": 1464
+  },
+  {
+   "text": "sent him back",
+   "f0": 1464,
+   "f1": 1485
+  },
+  {
+   "text": "into the first one,",
+   "f0": 1485,
+   "f1": 1515
+  },
+  {
+   "text": "and the train home",
+   "f0": 1515,
+   "f1": 1538
+  },
+  {
+   "text": "took him to the second",
+   "f0": 1538,
+   "f1": 1572
+  },
+  {
+   "text": "His name was",
+   "f0": 1587,
+   "f1": 1620
+  },
+  {
+   "text": "Tsutomu Yamaguchi",
+   "f0": 1620,
+   "f1": 1653
+  }
+ ]
+}

@@ -1,0 +1,1094 @@
+{
+"words": [
+{
+"w": "This",
+"start": 0.0,
+"end": 0.2
+},
+{
+"w": "man",
+"start": 0.2,
+"end": 0.48
+},
+{
+"w": "survived",
+"start": 0.48,
+"end": 0.86
+},
+{
+"w": "an",
+"start": 0.86,
+"end": 1.18
+},
+{
+"w": "atomic",
+"start": 1.18,
+"end": 1.34
+},
+{
+"w": "bomb,",
+"start": 1.34,
+"end": 1.88
+},
+{
+"w": "took",
+"start": 2.26,
+"end": 2.42
+},
+{
+"w": "the",
+"start": 2.42,
+"end": 2.58
+},
+{
+"w": "train",
+"start": 2.58,
+"end": 2.78
+},
+{
+"w": "home,",
+"start": 2.78,
+"end": 3.06
+},
+{
+"w": "and",
+"start": 3.46,
+"end": 3.54
+},
+{
+"w": "three",
+"start": 3.54,
+"end": 3.86
+},
+{
+"w": "days",
+"start": 3.86,
+"end": 4.08
+},
+{
+"w": "later,",
+"start": 4.08,
+"end": 4.42
+},
+{
+"w": "it",
+"start": 4.74,
+"end": 4.82
+},
+{
+"w": "happened",
+"start": 4.82,
+"end": 5.12
+},
+{
+"w": "again.",
+"start": 5.12,
+"end": 5.52
+},
+{
+"w": "In",
+"start": 6.34,
+"end": 6.44
+},
+{
+"w": "the",
+"start": 6.44,
+"end": 6.5
+},
+{
+"w": "summer",
+"start": 6.5,
+"end": 6.74
+},
+{
+"w": "of",
+"start": 6.74,
+"end": 6.96
+},
+{
+"w": "nineteen",
+"start": 6.96,
+"end": 7.27
+},
+{
+"w": "forty-five,",
+"start": 7.27,
+"end": 7.58
+},
+{
+"w": "he",
+"start": 8.24,
+"end": 8.4
+},
+{
+"w": "was",
+"start": 8.4,
+"end": 8.5
+},
+{
+"w": "a",
+"start": 8.5,
+"end": 8.62
+},
+{
+"w": "young",
+"start": 8.62,
+"end": 8.8
+},
+{
+"w": "ship",
+"start": 8.8,
+"end": 9.12
+},
+{
+"w": "engineer",
+"start": 9.12,
+"end": 9.44
+},
+{
+"w": "from",
+"start": 9.44,
+"end": 9.78
+},
+{
+"w": "Nagasaki,",
+"start": 9.78,
+"end": 10.28
+},
+{
+"w": "on",
+"start": 10.28,
+"end": 10.8
+},
+{
+"w": "the",
+"start": 10.8,
+"end": 10.9
+},
+{
+"w": "last",
+"start": 10.9,
+"end": 11.14
+},
+{
+"w": "day",
+"start": 11.14,
+"end": 11.44
+},
+{
+"w": "of",
+"start": 11.44,
+"end": 11.56
+},
+{
+"w": "a",
+"start": 11.56,
+"end": 11.64
+},
+{
+"w": "work",
+"start": 11.64,
+"end": 11.82
+},
+{
+"w": "trip",
+"start": 11.82,
+"end": 12.08
+},
+{
+"w": "in",
+"start": 12.08,
+"end": 12.26
+},
+{
+"w": "Hiroshima.",
+"start": 12.26,
+"end": 12.5
+},
+{
+"w": "He",
+"start": 13.3,
+"end": 13.52
+},
+{
+"w": "was",
+"start": 13.52,
+"end": 13.62
+},
+{
+"w": "walking",
+"start": 13.62,
+"end": 13.88
+},
+{
+"w": "to",
+"start": 13.88,
+"end": 14.1
+},
+{
+"w": "the",
+"start": 14.1,
+"end": 14.22
+},
+{
+"w": "train",
+"start": 14.22,
+"end": 14.42
+},
+{
+"w": "station",
+"start": 14.42,
+"end": 14.78
+},
+{
+"w": "when",
+"start": 14.78,
+"end": 15.2
+},
+{
+"w": "he",
+"start": 15.2,
+"end": 15.3
+},
+{
+"w": "realized",
+"start": 15.3,
+"end": 15.66
+},
+{
+"w": "he",
+"start": 15.66,
+"end": 16.04
+},
+{
+"w": "had",
+"start": 16.04,
+"end": 16.06
+},
+{
+"w": "forgotten",
+"start": 16.06,
+"end": 16.44
+},
+{
+"w": "his",
+"start": 16.44,
+"end": 16.68
+},
+{
+"w": "name",
+"start": 16.68,
+"end": 16.92
+},
+{
+"w": "stamp,",
+"start": 16.92,
+"end": 17.3
+},
+{
+"w": "the",
+"start": 17.72,
+"end": 17.78
+},
+{
+"w": "one",
+"start": 17.78,
+"end": 17.9
+},
+{
+"w": "Japanese",
+"start": 17.9,
+"end": 18.12
+},
+{
+"w": "workers",
+"start": 18.12,
+"end": 18.7
+},
+{
+"w": "used",
+"start": 18.7,
+"end": 18.98
+},
+{
+"w": "instead",
+"start": 18.98,
+"end": 19.38
+},
+{
+"w": "of",
+"start": 19.38,
+"end": 19.52
+},
+{
+"w": "a",
+"start": 19.52,
+"end": 19.6
+},
+{
+"w": "signature,",
+"start": 19.6,
+"end": 19.88
+},
+{
+"w": "so",
+"start": 20.46,
+"end": 20.68
+},
+{
+"w": "he",
+"start": 20.68,
+"end": 21.0
+},
+{
+"w": "turned",
+"start": 21.0,
+"end": 21.2
+},
+{
+"w": "back.",
+"start": 21.2,
+"end": 21.5
+},
+{
+"w": "Then",
+"start": 22.24,
+"end": 22.4
+},
+{
+"w": "he",
+"start": 22.4,
+"end": 22.66
+},
+{
+"w": "saw",
+"start": 22.66,
+"end": 22.86
+},
+{
+"w": "a",
+"start": 22.86,
+"end": 22.96
+},
+{
+"w": "plane",
+"start": 22.96,
+"end": 23.26
+},
+{
+"w": "and",
+"start": 23.26,
+"end": 23.68
+},
+{
+"w": "two",
+"start": 23.68,
+"end": 23.92
+},
+{
+"w": "small",
+"start": 23.92,
+"end": 24.32
+},
+{
+"w": "parachutes,",
+"start": 24.32,
+"end": 24.98
+},
+{
+"w": "and",
+"start": 24.98,
+"end": 25.44
+},
+{
+"w": "the",
+"start": 25.44,
+"end": 25.54
+},
+{
+"w": "sky",
+"start": 25.54,
+"end": 25.82
+},
+{
+"w": "flashed",
+"start": 25.82,
+"end": 26.26
+},
+{
+"w": "white.",
+"start": 26.26,
+"end": 26.8
+},
+{
+"w": "The",
+"start": 27.32,
+"end": 27.58
+},
+{
+"w": "bomb",
+"start": 27.58,
+"end": 27.74
+},
+{
+"w": "went",
+"start": 27.74,
+"end": 28.0
+},
+{
+"w": "off",
+"start": 28.0,
+"end": 28.16
+},
+{
+"w": "three",
+"start": 28.16,
+"end": 28.52
+},
+{
+"w": "kilometers",
+"start": 28.52,
+"end": 28.82
+},
+{
+"w": "away,",
+"start": 28.82,
+"end": 29.34
+},
+{
+"w": "knocked",
+"start": 29.66,
+"end": 29.9
+},
+{
+"w": "him",
+"start": 29.9,
+"end": 30.14
+},
+{
+"w": "down",
+"start": 30.14,
+"end": 30.36
+},
+{
+"w": "and",
+"start": 30.36,
+"end": 30.66
+},
+{
+"w": "burned",
+"start": 30.66,
+"end": 30.94
+},
+{
+"w": "the",
+"start": 30.94,
+"end": 31.16
+},
+{
+"w": "left",
+"start": 31.16,
+"end": 31.32
+},
+{
+"w": "side",
+"start": 31.32,
+"end": 31.62
+},
+{
+"w": "of",
+"start": 31.62,
+"end": 31.72
+},
+{
+"w": "his",
+"start": 31.72,
+"end": 31.82
+},
+{
+"w": "body,",
+"start": 31.82,
+"end": 32.08
+},
+{
+"w": "but",
+"start": 32.56,
+"end": 32.74
+},
+{
+"w": "he",
+"start": 32.74,
+"end": 32.88
+},
+{
+"w": "was",
+"start": 32.88,
+"end": 33.0
+},
+{
+"w": "alive.",
+"start": 33.0,
+"end": 33.24
+},
+{
+"w": "The",
+"start": 34.08,
+"end": 34.2
+},
+{
+"w": "next",
+"start": 34.2,
+"end": 34.34
+},
+{
+"w": "day",
+"start": 34.34,
+"end": 34.64
+},
+{
+"w": "he",
+"start": 34.64,
+"end": 34.86
+},
+{
+"w": "took",
+"start": 34.86,
+"end": 35.04
+},
+{
+"w": "the",
+"start": 35.04,
+"end": 35.18
+},
+{
+"w": "train",
+"start": 35.18,
+"end": 35.4
+},
+{
+"w": "home",
+"start": 35.4,
+"end": 35.66
+},
+{
+"w": "to",
+"start": 35.66,
+"end": 35.88
+},
+{
+"w": "Nagasaki,",
+"start": 35.88,
+"end": 36.22
+},
+{
+"w": "and",
+"start": 36.76,
+"end": 36.92
+},
+{
+"w": "on",
+"start": 36.92,
+"end": 37.04
+},
+{
+"w": "August",
+"start": 37.04,
+"end": 37.32
+},
+{
+"w": "ninth,",
+"start": 37.32,
+"end": 37.92
+},
+{
+"w": "covered",
+"start": 38.04,
+"end": 38.32
+},
+{
+"w": "in",
+"start": 38.32,
+"end": 38.48
+},
+{
+"w": "bandages,",
+"start": 38.48,
+"end": 38.96
+},
+{
+"w": "he",
+"start": 39.34,
+"end": 39.46
+},
+{
+"w": "went",
+"start": 39.46,
+"end": 39.6
+},
+{
+"w": "back",
+"start": 39.6,
+"end": 39.8
+},
+{
+"w": "to",
+"start": 39.8,
+"end": 40.0
+},
+{
+"w": "work.",
+"start": 40.0,
+"end": 40.18
+},
+{
+"w": "He",
+"start": 40.84,
+"end": 40.98
+},
+{
+"w": "was",
+"start": 40.98,
+"end": 41.06
+},
+{
+"w": "telling",
+"start": 41.06,
+"end": 41.26
+},
+{
+"w": "his",
+"start": 41.26,
+"end": 41.5
+},
+{
+"w": "boss",
+"start": 41.5,
+"end": 41.76
+},
+{
+"w": "that",
+"start": 41.76,
+"end": 42.04
+},
+{
+"w": "one",
+"start": 42.04,
+"end": 42.34
+},
+{
+"w": "bomb",
+"start": 42.34,
+"end": 42.72
+},
+{
+"w": "had",
+"start": 42.72,
+"end": 42.98
+},
+{
+"w": "destroyed",
+"start": 42.98,
+"end": 43.32
+},
+{
+"w": "a",
+"start": 43.32,
+"end": 43.54
+},
+{
+"w": "whole",
+"start": 43.54,
+"end": 43.78
+},
+{
+"w": "city,",
+"start": 43.78,
+"end": 44.16
+},
+{
+"w": "and",
+"start": 44.56,
+"end": 44.66
+},
+{
+"w": "his",
+"start": 44.66,
+"end": 44.74
+},
+{
+"w": "boss",
+"start": 44.74,
+"end": 44.98
+},
+{
+"w": "said",
+"start": 44.98,
+"end": 45.28
+},
+{
+"w": "he",
+"start": 45.28,
+"end": 45.38
+},
+{
+"w": "was",
+"start": 45.38,
+"end": 45.48
+},
+{
+"w": "crazy,",
+"start": 45.48,
+"end": 45.8
+},
+{
+"w": "when",
+"start": 45.8,
+"end": 46.5
+},
+{
+"w": "the",
+"start": 46.5,
+"end": 46.62
+},
+{
+"w": "window",
+"start": 46.62,
+"end": 46.9
+},
+{
+"w": "flashed",
+"start": 46.9,
+"end": 47.3
+},
+{
+"w": "white",
+"start": 47.3,
+"end": 47.76
+},
+{
+"w": "again.",
+"start": 47.76,
+"end": 48.18
+},
+{
+"w": "The",
+"start": 48.9,
+"end": 49.04
+},
+{
+"w": "second",
+"start": 49.04,
+"end": 49.36
+},
+{
+"w": "bomb",
+"start": 49.36,
+"end": 49.62
+},
+{
+"w": "hit",
+"start": 49.62,
+"end": 49.92
+},
+{
+"w": "Nagasaki,",
+"start": 49.92,
+"end": 50.38
+},
+{
+"w": "again",
+"start": 50.94,
+"end": 51.24
+},
+{
+"w": "three",
+"start": 51.24,
+"end": 51.62
+},
+{
+"w": "kilometers",
+"start": 51.62,
+"end": 51.9
+},
+{
+"w": "away,",
+"start": 51.9,
+"end": 52.4
+},
+{
+"w": "and",
+"start": 52.64,
+"end": 52.96
+},
+{
+"w": "again,",
+"start": 52.96,
+"end": 53.24
+},
+{
+"w": "he",
+"start": 53.24,
+"end": 53.82
+},
+{
+"w": "survived.",
+"start": 53.82,
+"end": 54.06
+},
+{
+"w": "He",
+"start": 54.84,
+"end": 55.12
+},
+{
+"w": "lived",
+"start": 55.12,
+"end": 55.36
+},
+{
+"w": "to",
+"start": 55.36,
+"end": 55.6
+},
+{
+"w": "ninety-three,",
+"start": 55.6,
+"end": 55.94
+},
+{
+"w": "spent",
+"start": 56.68,
+"end": 56.88
+},
+{
+"w": "his",
+"start": 56.88,
+"end": 57.08
+},
+{
+"w": "last",
+"start": 57.08,
+"end": 57.26
+},
+{
+"w": "years",
+"start": 57.26,
+"end": 57.64
+},
+{
+"w": "speaking",
+"start": 57.64,
+"end": 58.0
+},
+{
+"w": "out",
+"start": 58.0,
+"end": 58.34
+},
+{
+"w": "against",
+"start": 58.34,
+"end": 58.54
+},
+{
+"w": "these",
+"start": 58.54,
+"end": 58.84
+},
+{
+"w": "bombs,",
+"start": 58.84,
+"end": 59.14
+},
+{
+"w": "and",
+"start": 59.66,
+"end": 59.74
+},
+{
+"w": "he",
+"start": 59.74,
+"end": 59.86
+},
+{
+"w": "is",
+"start": 59.86,
+"end": 59.94
+},
+{
+"w": "still",
+"start": 59.94,
+"end": 60.24
+},
+{
+"w": "the",
+"start": 60.24,
+"end": 60.48
+},
+{
+"w": "only",
+"start": 60.48,
+"end": 60.78
+},
+{
+"w": "person",
+"start": 60.78,
+"end": 61.32
+},
+{
+"w": "Japan",
+"start": 61.32,
+"end": 61.5
+},
+{
+"w": "has",
+"start": 61.5,
+"end": 61.9
+},
+{
+"w": "officially",
+"start": 61.9,
+"end": 62.2
+},
+{
+"w": "recognized",
+"start": 62.2,
+"end": 62.86
+},
+{
+"w": "as",
+"start": 62.86,
+"end": 63.24
+},
+{
+"w": "surviving",
+"start": 63.24,
+"end": 63.58
+},
+{
+"w": "both.",
+"start": 63.58,
+"end": 64.1
+},
+{
+"w": "One",
+"start": 64.88,
+"end": 65.06
+},
+{
+"w": "forgotten",
+"start": 65.06,
+"end": 65.38
+},
+{
+"w": "stamp",
+"start": 65.38,
+"end": 65.92
+},
+{
+"w": "sent",
+"start": 65.92,
+"end": 66.2
+},
+{
+"w": "him",
+"start": 66.2,
+"end": 66.4
+},
+{
+"w": "back",
+"start": 66.4,
+"end": 66.62
+},
+{
+"w": "into",
+"start": 66.62,
+"end": 66.82
+},
+{
+"w": "the",
+"start": 66.82,
+"end": 67.0
+},
+{
+"w": "first",
+"start": 67.0,
+"end": 67.26
+},
+{
+"w": "one,",
+"start": 67.26,
+"end": 67.5
+},
+{
+"w": "and",
+"start": 67.76,
+"end": 67.94
+},
+{
+"w": "the",
+"start": 67.94,
+"end": 68.02
+},
+{
+"w": "train",
+"start": 68.02,
+"end": 68.22
+},
+{
+"w": "home",
+"start": 68.22,
+"end": 68.52
+},
+{
+"w": "took",
+"start": 68.52,
+"end": 68.96
+},
+{
+"w": "him",
+"start": 68.96,
+"end": 69.1
+},
+{
+"w": "to",
+"start": 69.1,
+"end": 69.24
+},
+{
+"w": "the",
+"start": 69.24,
+"end": 69.34
+},
+{
+"w": "second.",
+"start": 69.34,
+"end": 69.58
+},
+{
+"w": "His",
+"start": 70.26,
+"end": 70.44
+},
+{
+"w": "name",
+"start": 70.44,
+"end": 70.72
+},
+{
+"w": "was",
+"start": 70.72,
+"end": 71.08
+},
+{
+"w": "Tsutomu",
+"start": 71.08,
+"end": 71.64
+},
+{
+"w": "Yamaguchi.",
+"start": 71.64,
+"end": 72.14
+}
+]
+}

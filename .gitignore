@@ -1,0 +1,32 @@
+# зависимости и кэши (ставятся установкой)
+node_modules/
+.remotion/
+__pycache__/
+*.pyc
+# готовые рендеры и промежуточные кадры (большие, пересобираются)
+**/out/
+*.mp4
+*.mov
+*.npz
+*.log
+tmp/
+# бинарники и модели (скачивает установка)
+*.exe
+tools/asr/venv/
+tools/asr/models/
+# личное
+.claude/settings.local.json
+.env
+# метка «набор установлен на этом компьютере» (пишет скилл setup)
+.studio-ready
+
+# кадры чужих роликов — только для изучения, не распространять
+reference/**/*.png
+reference/**/*.jpg
+reference/**/*.webp
+study/**/*.png
+study/**/*.jpg
+study/**/*.webp
+
+# не публикуем (остаётся только на диске владельца)
+reference/faces-v2/

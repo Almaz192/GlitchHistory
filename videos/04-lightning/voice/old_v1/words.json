@@ -1,0 +1,1074 @@
+{
+"words": [
+{
+"w": "Your",
+"start": 0.0,
+"end": 0.14
+},
+{
+"w": "odds",
+"start": 0.14,
+"end": 0.4
+},
+{
+"w": "of",
+"start": 0.4,
+"end": 0.54
+},
+{
+"w": "being",
+"start": 0.54,
+"end": 0.7
+},
+{
+"w": "struck",
+"start": 0.7,
+"end": 0.94
+},
+{
+"w": "by",
+"start": 0.94,
+"end": 1.2
+},
+{
+"w": "lightning",
+"start": 1.2,
+"end": 1.46
+},
+{
+"w": "are",
+"start": 1.46,
+"end": 1.82
+},
+{
+"w": "about",
+"start": 1.82,
+"end": 2.0
+},
+{
+"w": "one",
+"start": 2.0,
+"end": 2.38
+},
+{
+"w": "in",
+"start": 2.38,
+"end": 2.52
+},
+{
+"w": "fifteen",
+"start": 2.52,
+"end": 2.86
+},
+{
+"w": "thousand,",
+"start": 2.86,
+"end": 3.68
+},
+{
+"w": "and",
+"start": 3.82,
+"end": 3.96
+},
+{
+"w": "one",
+"start": 3.96,
+"end": 4.2
+},
+{
+"w": "man",
+"start": 4.2,
+"end": 4.48
+},
+{
+"w": "was",
+"start": 4.48,
+"end": 4.66
+},
+{
+"w": "hit",
+"start": 4.66,
+"end": 4.82
+},
+{
+"w": "seven",
+"start": 4.82,
+"end": 5.26
+},
+{
+"w": "times.",
+"start": 5.26,
+"end": 5.64
+},
+{
+"w": "In",
+"start": 6.1,
+"end": 6.18
+},
+{
+"w": "nineteen",
+"start": 6.18,
+"end": 6.46
+},
+{
+"w": "forty-two,",
+"start": 6.46,
+"end": 6.74
+},
+{
+"w": "a",
+"start": 7.38,
+"end": 7.48
+},
+{
+"w": "young",
+"start": 7.48,
+"end": 7.66
+},
+{
+"w": "park",
+"start": 7.66,
+"end": 7.88
+},
+{
+"w": "ranger",
+"start": 7.88,
+"end": 8.2
+},
+{
+"w": "in",
+"start": 8.2,
+"end": 8.46
+},
+{
+"w": "Virginia",
+"start": 8.46,
+"end": 8.78
+},
+{
+"w": "hid",
+"start": 8.78,
+"end": 9.2
+},
+{
+"w": "from",
+"start": 9.2,
+"end": 9.42
+},
+{
+"w": "a",
+"start": 9.42,
+"end": 9.52
+},
+{
+"w": "storm",
+"start": 9.52,
+"end": 9.74
+},
+{
+"w": "in",
+"start": 9.74,
+"end": 10.0
+},
+{
+"w": "a",
+"start": 10.0,
+"end": 10.06
+},
+{
+"w": "fire",
+"start": 10.06,
+"end": 10.3
+},
+{
+"w": "tower",
+"start": 10.3,
+"end": 10.66
+},
+{
+"w": "that",
+"start": 10.66,
+"end": 10.94
+},
+{
+"w": "had",
+"start": 10.94,
+"end": 11.1
+},
+{
+"w": "no",
+"start": 11.1,
+"end": 11.38
+},
+{
+"w": "lightning",
+"start": 11.38,
+"end": 11.72
+},
+{
+"w": "rod.",
+"start": 11.72,
+"end": 12.02
+},
+{
+"w": "Lightning",
+"start": 12.24,
+"end": 12.42
+},
+{
+"w": "hit",
+"start": 12.42,
+"end": 12.78
+},
+{
+"w": "the",
+"start": 12.78,
+"end": 12.94
+},
+{
+"w": "tower,",
+"start": 12.94,
+"end": 13.18
+},
+{
+"w": "so",
+"start": 13.46,
+"end": 13.58
+},
+{
+"w": "he",
+"start": 13.58,
+"end": 13.68
+},
+{
+"w": "ran",
+"start": 13.68,
+"end": 13.86
+},
+{
+"w": "outside,",
+"start": 13.86,
+"end": 14.1
+},
+{
+"w": "and",
+"start": 14.58,
+"end": 14.7
+},
+{
+"w": "a",
+"start": 14.7,
+"end": 14.78
+},
+{
+"w": "few",
+"start": 14.78,
+"end": 14.94
+},
+{
+"w": "steps",
+"start": 14.94,
+"end": 15.16
+},
+{
+"w": "later,",
+"start": 15.16,
+"end": 15.52
+},
+{
+"w": "it",
+"start": 15.76,
+"end": 15.92
+},
+{
+"w": "hit",
+"start": 15.92,
+"end": 16.1
+},
+{
+"w": "him",
+"start": 16.1,
+"end": 16.42
+},
+{
+"w": "and",
+"start": 16.42,
+"end": 16.68
+},
+{
+"w": "burned",
+"start": 16.68,
+"end": 16.96
+},
+{
+"w": "a",
+"start": 16.96,
+"end": 17.14
+},
+{
+"w": "hole",
+"start": 17.14,
+"end": 17.4
+},
+{
+"w": "through",
+"start": 17.4,
+"end": 17.72
+},
+{
+"w": "his",
+"start": 17.72,
+"end": 17.86
+},
+{
+"w": "shoe.",
+"start": 17.86,
+"end": 18.14
+},
+{
+"w": "Twenty-seven",
+"start": 18.76,
+"end": 18.76
+},
+{
+"w": "years",
+"start": 18.76,
+"end": 19.18
+},
+{
+"w": "later,",
+"start": 19.18,
+"end": 19.58
+},
+{
+"w": "a",
+"start": 19.76,
+"end": 19.9
+},
+{
+"w": "bolt",
+"start": 19.9,
+"end": 20.1
+},
+{
+"w": "jumped",
+"start": 20.1,
+"end": 20.42
+},
+{
+"w": "through",
+"start": 20.42,
+"end": 20.72
+},
+{
+"w": "his",
+"start": 20.72,
+"end": 20.86
+},
+{
+"w": "truck",
+"start": 20.86,
+"end": 21.12
+},
+{
+"w": "window,",
+"start": 21.12,
+"end": 21.46
+},
+{
+"w": "burned",
+"start": 21.74,
+"end": 21.94
+},
+{
+"w": "off",
+"start": 21.94,
+"end": 22.24
+},
+{
+"w": "his",
+"start": 22.24,
+"end": 22.38
+},
+{
+"w": "eyebrows",
+"start": 22.38,
+"end": 22.72
+},
+{
+"w": "and",
+"start": 22.72,
+"end": 23.16
+},
+{
+"w": "knocked",
+"start": 23.16,
+"end": 23.38
+},
+{
+"w": "him",
+"start": 23.38,
+"end": 23.62
+},
+{
+"w": "out,",
+"start": 23.62,
+"end": 23.82
+},
+{
+"w": "and",
+"start": 24.0,
+"end": 24.12
+},
+{
+"w": "the",
+"start": 24.12,
+"end": 24.22
+},
+{
+"w": "truck",
+"start": 24.22,
+"end": 24.44
+},
+{
+"w": "rolled",
+"start": 24.44,
+"end": 24.7
+},
+{
+"w": "to",
+"start": 24.7,
+"end": 24.94
+},
+{
+"w": "a",
+"start": 24.94,
+"end": 25.04
+},
+{
+"w": "stop",
+"start": 25.04,
+"end": 25.26
+},
+{
+"w": "at",
+"start": 25.26,
+"end": 25.5
+},
+{
+"w": "the",
+"start": 25.5,
+"end": 25.6
+},
+{
+"w": "edge",
+"start": 25.6,
+"end": 25.78
+},
+{
+"w": "of",
+"start": 25.78,
+"end": 25.9
+},
+{
+"w": "a",
+"start": 25.9,
+"end": 25.96
+},
+{
+"w": "cliff.",
+"start": 25.96,
+"end": 26.2
+},
+{
+"w": "The",
+"start": 26.54,
+"end": 26.62
+},
+{
+"w": "next",
+"start": 26.62,
+"end": 26.74
+},
+{
+"w": "summer,",
+"start": 26.74,
+"end": 27.06
+},
+{
+"w": "it",
+"start": 27.28,
+"end": 27.4
+},
+{
+"w": "found",
+"start": 27.4,
+"end": 27.68
+},
+{
+"w": "him",
+"start": 27.68,
+"end": 27.84
+},
+{
+"w": "in",
+"start": 27.84,
+"end": 27.92
+},
+{
+"w": "his",
+"start": 27.92,
+"end": 28.02
+},
+{
+"w": "front",
+"start": 28.02,
+"end": 28.26
+},
+{
+"w": "yard,",
+"start": 28.26,
+"end": 28.56
+},
+{
+"w": "and",
+"start": 28.56,
+"end": 28.88
+},
+{
+"w": "then",
+"start": 28.88,
+"end": 29.04
+},
+{
+"w": "even",
+"start": 29.04,
+"end": 29.42
+},
+{
+"w": "indoors,",
+"start": 29.42,
+"end": 29.88
+},
+{
+"w": "where",
+"start": 29.88,
+"end": 30.34
+},
+{
+"w": "it",
+"start": 30.34,
+"end": 30.44
+},
+{
+"w": "set",
+"start": 30.44,
+"end": 30.62
+},
+{
+"w": "his",
+"start": 30.62,
+"end": 30.78
+},
+{
+"w": "hair",
+"start": 30.78,
+"end": 31.02
+},
+{
+"w": "on",
+"start": 31.02,
+"end": 31.2
+},
+{
+"w": "fire,",
+"start": 31.2,
+"end": 31.48
+},
+{
+"w": "so",
+"start": 31.76,
+"end": 31.86
+},
+{
+"w": "he",
+"start": 31.86,
+"end": 31.96
+},
+{
+"w": "started",
+"start": 31.96,
+"end": 32.18
+},
+{
+"w": "carrying",
+"start": 32.18,
+"end": 32.48
+},
+{
+"w": "a",
+"start": 32.48,
+"end": 32.76
+},
+{
+"w": "can",
+"start": 32.76,
+"end": 32.94
+},
+{
+"w": "of",
+"start": 32.94,
+"end": 33.06
+},
+{
+"w": "water",
+"start": 33.06,
+"end": 33.36
+},
+{
+"w": "in",
+"start": 33.36,
+"end": 33.54
+},
+{
+"w": "his",
+"start": 33.54,
+"end": 33.64
+},
+{
+"w": "truck.",
+"start": 33.64,
+"end": 33.88
+},
+{
+"w": "In",
+"start": 34.14,
+"end": 34.2
+},
+{
+"w": "nineteen",
+"start": 34.2,
+"end": 34.54
+},
+{
+"w": "seventy-three,",
+"start": 34.54,
+"end": 34.88
+},
+{
+"w": "a",
+"start": 35.46,
+"end": 35.54
+},
+{
+"w": "storm",
+"start": 35.54,
+"end": 35.78
+},
+{
+"w": "cloud",
+"start": 35.78,
+"end": 36.08
+},
+{
+"w": "seemed",
+"start": 36.08,
+"end": 36.42
+},
+{
+"w": "to",
+"start": 36.42,
+"end": 36.58
+},
+{
+"w": "follow",
+"start": 36.58,
+"end": 36.9
+},
+{
+"w": "his",
+"start": 36.9,
+"end": 37.14
+},
+{
+"w": "truck,",
+"start": 37.14,
+"end": 37.4
+},
+{
+"w": "and",
+"start": 37.62,
+"end": 37.7
+},
+{
+"w": "the",
+"start": 37.7,
+"end": 37.8
+},
+{
+"w": "moment",
+"start": 37.8,
+"end": 38.1
+},
+{
+"w": "he",
+"start": 38.1,
+"end": 38.26
+},
+{
+"w": "stepped",
+"start": 38.26,
+"end": 38.44
+},
+{
+"w": "out,",
+"start": 38.44,
+"end": 38.78
+},
+{
+"w": "it",
+"start": 38.96,
+"end": 39.12
+},
+{
+"w": "struck,",
+"start": 39.12,
+"end": 39.38
+},
+{
+"w": "so",
+"start": 39.8,
+"end": 39.84
+},
+{
+"w": "he",
+"start": 39.84,
+"end": 39.94
+},
+{
+"w": "crawled",
+"start": 39.94,
+"end": 40.16
+},
+{
+"w": "back",
+"start": 40.16,
+"end": 40.52
+},
+{
+"w": "and",
+"start": 40.52,
+"end": 40.78
+},
+{
+"w": "poured",
+"start": 40.78,
+"end": 41.04
+},
+{
+"w": "the",
+"start": 41.04,
+"end": 41.24
+},
+{
+"w": "water",
+"start": 41.24,
+"end": 41.48
+},
+{
+"w": "over",
+"start": 41.48,
+"end": 41.82
+},
+{
+"w": "his",
+"start": 41.82,
+"end": 41.96
+},
+{
+"w": "burning",
+"start": 41.96,
+"end": 42.16
+},
+{
+"w": "hair.",
+"start": 42.16,
+"end": 42.56
+},
+{
+"w": "After",
+"start": 42.82,
+"end": 43.02
+},
+{
+"w": "that,",
+"start": 43.02,
+"end": 43.26
+},
+{
+"w": "his",
+"start": 43.44,
+"end": 43.6
+},
+{
+"w": "coworkers",
+"start": 43.6,
+"end": 43.94
+},
+{
+"w": "walked",
+"start": 43.94,
+"end": 44.32
+},
+{
+"w": "away",
+"start": 44.32,
+"end": 44.64
+},
+{
+"w": "from",
+"start": 44.64,
+"end": 44.88
+},
+{
+"w": "him",
+"start": 44.88,
+"end": 45.02
+},
+{
+"w": "whenever",
+"start": 45.02,
+"end": 45.18
+},
+{
+"w": "it",
+"start": 45.18,
+"end": 45.48
+},
+{
+"w": "thundered.",
+"start": 45.48,
+"end": 45.86
+},
+{
+"w": "Number",
+"start": 46.24,
+"end": 46.24
+},
+{
+"w": "six",
+"start": 46.24,
+"end": 46.56
+},
+{
+"w": "hit",
+"start": 46.56,
+"end": 46.82
+},
+{
+"w": "him",
+"start": 46.82,
+"end": 46.94
+},
+{
+"w": "on",
+"start": 46.94,
+"end": 47.04
+},
+{
+"w": "a",
+"start": 47.04,
+"end": 47.1
+},
+{
+"w": "trail,",
+"start": 47.1,
+"end": 47.4
+},
+{
+"w": "and",
+"start": 47.7,
+"end": 47.76
+},
+{
+"w": "number",
+"start": 47.76,
+"end": 47.92
+},
+{
+"w": "seven",
+"start": 47.92,
+"end": 48.34
+},
+{
+"w": "hit",
+"start": 48.34,
+"end": 48.58
+},
+{
+"w": "him",
+"start": 48.58,
+"end": 48.74
+},
+{
+"w": "while",
+"start": 48.74,
+"end": 48.82
+},
+{
+"w": "he",
+"start": 48.82,
+"end": 48.96
+},
+{
+"w": "was",
+"start": 48.96,
+"end": 49.06
+},
+{
+"w": "fishing,",
+"start": 49.06,
+"end": 49.38
+},
+{
+"w": "and",
+"start": 49.64,
+"end": 49.74
+},
+{
+"w": "then",
+"start": 49.74,
+"end": 49.84
+},
+{
+"w": "a",
+"start": 49.84,
+"end": 49.9
+},
+{
+"w": "bear",
+"start": 49.9,
+"end": 50.18
+},
+{
+"w": "came",
+"start": 50.18,
+"end": 50.44
+},
+{
+"w": "to",
+"start": 50.44,
+"end": 50.62
+},
+{
+"w": "steal",
+"start": 50.62,
+"end": 50.82
+},
+{
+"w": "his",
+"start": 50.82,
+"end": 51.04
+},
+{
+"w": "fish.",
+"start": 51.04,
+"end": 51.32
+},
+{
+"w": "They",
+"start": 51.76,
+"end": 51.82
+},
+{
+"w": "say",
+"start": 51.82,
+"end": 52.0
+},
+{
+"w": "lightning",
+"start": 52.0,
+"end": 52.24
+},
+{
+"w": "never",
+"start": 52.24,
+"end": 52.7
+},
+{
+"w": "strikes",
+"start": 52.7,
+"end": 52.98
+},
+{
+"w": "the",
+"start": 52.98,
+"end": 53.2
+},
+{
+"w": "same",
+"start": 53.2,
+"end": 53.4
+},
+{
+"w": "place",
+"start": 53.4,
+"end": 53.64
+},
+{
+"w": "twice.",
+"start": 53.64,
+"end": 53.92
+},
+{
+"w": "It",
+"start": 54.42,
+"end": 54.5
+},
+{
+"w": "just",
+"start": 54.5,
+"end": 54.68
+},
+{
+"w": "kept",
+"start": 54.68,
+"end": 54.94
+},
+{
+"w": "finding",
+"start": 54.94,
+"end": 55.4
+},
+{
+"w": "him.",
+"start": 55.4,
+"end": 55.68
+},
+{
+"w": "His",
+"start": 56.46,
+"end": 56.5
+},
+{
+"w": "name",
+"start": 56.5,
+"end": 56.72
+},
+{
+"w": "was",
+"start": 56.72,
+"end": 57.18
+},
+{
+"w": "Roy",
+"start": 57.18,
+"end": 57.46
+},
+{
+"w": "Sullivan.",
+"start": 57.46,
+"end": 57.82
+}
+]
+}

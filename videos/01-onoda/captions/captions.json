@@ -1,0 +1,482 @@
+{
+ "fps": 30,
+ "font": "Montserrat Black",
+ "size": 72,
+ "groups": [
+  {
+   "text": "This soldier",
+   "f0": 0,
+   "f1": 13
+  },
+  {
+   "text": "kept fighting",
+   "f0": 13,
+   "f1": 36
+  },
+  {
+   "text": "for twenty-nine years,",
+   "f0": 36,
+   "f1": 74
+  },
+  {
+   "text": "in a war",
+   "f0": 74,
+   "f1": 97
+  },
+  {
+   "text": "that had",
+   "f0": 97,
+   "f1": 109
+  },
+  {
+   "text": "already ended",
+   "f0": 109,
+   "f1": 143
+  },
+  {
+   "text": "In 1944,",
+   "f0": 143,
+   "f1": 165
+  },
+  {
+   "text": "at just twenty-two,",
+   "f0": 180,
+   "f1": 203
+  },
+  {
+   "text": "he was sent",
+   "f0": 219,
+   "f1": 233
+  },
+  {
+   "text": "as a spy",
+   "f0": 233,
+   "f1": 249
+  },
+  {
+   "text": "to a small",
+   "f0": 249,
+   "f1": 267
+  },
+  {
+   "text": "island",
+   "f0": 267,
+   "f1": 283
+  },
+  {
+   "text": "in the Philippines,",
+   "f0": 283,
+   "f1": 301
+  },
+  {
+   "text": "with an order",
+   "f0": 301,
+   "f1": 327
+  },
+  {
+   "text": "that would change",
+   "f0": 327,
+   "f1": 344
+  },
+  {
+   "text": "his whole life,",
+   "f0": 344,
+   "f1": 384
+  },
+  {
+   "text": "never surrender,",
+   "f0": 384,
+   "f1": 408
+  },
+  {
+   "text": "and a promise",
+   "f0": 421,
+   "f1": 434
+  },
+  {
+   "text": "from his commander",
+   "f0": 434,
+   "f1": 453
+  },
+  {
+   "text": "that no matter",
+   "f0": 453,
+   "f1": 474
+  },
+  {
+   "text": "what happened,",
+   "f0": 474,
+   "f1": 506
+  },
+  {
+   "text": "they would come",
+   "f0": 506,
+   "f1": 519
+  },
+  {
+   "text": "back for him",
+   "f0": 519,
+   "f1": 543
+  },
+  {
+   "text": "A year later",
+   "f0": 543,
+   "f1": 565
+  },
+  {
+   "text": "the war",
+   "f0": 565,
+   "f1": 573
+  },
+  {
+   "text": "was over,",
+   "f0": 573,
+   "f1": 599
+  },
+  {
+   "text": "and planes dropped",
+   "f0": 599,
+   "f1": 619
+  },
+  {
+   "text": "thousands of papers",
+   "f0": 619,
+   "f1": 650
+  },
+  {
+   "text": "over the island",
+   "f0": 650,
+   "f1": 670
+  },
+  {
+   "text": "saying so,",
+   "f0": 670,
+   "f1": 697
+  },
+  {
+   "text": "but he",
+   "f0": 697,
+   "f1": 705
+  },
+  {
+   "text": "had been taught",
+   "f0": 705,
+   "f1": 717
+  },
+  {
+   "text": "never to trust",
+   "f0": 717,
+   "f1": 742
+  },
+  {
+   "text": "the enemy,",
+   "f0": 742,
+   "f1": 754
+  },
+  {
+   "text": "so he called",
+   "f0": 754,
+   "f1": 783
+  },
+  {
+   "text": "it a trick",
+   "f0": 783,
+   "f1": 809
+  },
+  {
+   "text": "Then his own",
+   "f0": 809,
+   "f1": 828
+  },
+  {
+   "text": "father and brother",
+   "f0": 828,
+   "f1": 858
+  },
+  {
+   "text": "came to",
+   "f0": 858,
+   "f1": 871
+  },
+  {
+   "text": "the island",
+   "f0": 871,
+   "f1": 882
+  },
+  {
+   "text": "and called out",
+   "f0": 882,
+   "f1": 904
+  },
+  {
+   "text": "to him",
+   "f0": 904,
+   "f1": 913
+  },
+  {
+   "text": "through loudspeakers,",
+   "f0": 913,
+   "f1": 948
+  },
+  {
+   "text": "and even that,",
+   "f0": 948,
+   "f1": 972
+  },
+  {
+   "text": "he decided,",
+   "f0": 972,
+   "f1": 994
+  },
+  {
+   "text": "was a trick",
+   "f0": 994,
+   "f1": 1018
+  },
+  {
+   "text": "Search parties",
+   "f0": 1018,
+   "f1": 1032
+  },
+  {
+   "text": "hunted him",
+   "f0": 1032,
+   "f1": 1052
+  },
+  {
+   "text": "for decades,",
+   "f0": 1052,
+   "f1": 1068
+  },
+  {
+   "text": "two of",
+   "f0": 1086,
+   "f1": 1093
+  },
+  {
+   "text": "his men",
+   "f0": 1093,
+   "f1": 1104
+  },
+  {
+   "text": "were shot,",
+   "f0": 1104,
+   "f1": 1119
+  },
+  {
+   "text": "Japan",
+   "f0": 1138,
+   "f1": 1138
+  },
+  {
+   "text": "declared him dead,",
+   "f0": 1138,
+   "f1": 1176
+  },
+  {
+   "text": "and around thirty",
+   "f0": 1176,
+   "f1": 1195
+  },
+  {
+   "text": "islanders",
+   "f0": 1195,
+   "f1": 1212
+  },
+  {
+   "text": "lost their lives",
+   "f0": 1212,
+   "f1": 1237
+  },
+  {
+   "text": "to a war",
+   "f0": 1237,
+   "f1": 1255
+  },
+  {
+   "text": "that only he",
+   "f0": 1255,
+   "f1": 1282
+  },
+  {
+   "text": "still believed in",
+   "f0": 1282,
+   "f1": 1318
+  },
+  {
+   "text": "In 1974",
+   "f0": 1318,
+   "f1": 1347
+  },
+  {
+   "text": "a young traveler",
+   "f0": 1347,
+   "f1": 1375
+  },
+  {
+   "text": "from Japan",
+   "f0": 1375,
+   "f1": 1390
+  },
+  {
+   "text": "found him",
+   "f0": 1390,
+   "f1": 1418
+  },
+  {
+   "text": "and simply",
+   "f0": 1418,
+   "f1": 1433
+  },
+  {
+   "text": "told him the truth,",
+   "f0": 1433,
+   "f1": 1465
+  },
+  {
+   "text": "and he gave",
+   "f0": 1465,
+   "f1": 1478
+  },
+  {
+   "text": "one answer,",
+   "f0": 1478,
+   "f1": 1512
+  },
+  {
+   "text": "only my commander",
+   "f0": 1512,
+   "f1": 1531
+  },
+  {
+   "text": "can order me",
+   "f0": 1531,
+   "f1": 1554
+  },
+  {
+   "text": "to stop,",
+   "f0": 1554,
+   "f1": 1566
+  },
+  {
+   "text": "in person",
+   "f0": 1566,
+   "f1": 1584
+  },
+  {
+   "text": "So they found",
+   "f0": 1584,
+   "f1": 1617
+  },
+  {
+   "text": "that commander,",
+   "f0": 1617,
+   "f1": 1631
+  },
+  {
+   "text": "an old man",
+   "f0": 1644,
+   "f1": 1658
+  },
+  {
+   "text": "now selling books,",
+   "f0": 1658,
+   "f1": 1692
+  },
+  {
+   "text": "and he flew",
+   "f0": 1692,
+   "f1": 1707
+  },
+  {
+   "text": "to the jungle",
+   "f0": 1707,
+   "f1": 1720
+  },
+  {
+   "text": "to give",
+   "f0": 1720,
+   "f1": 1734
+  },
+  {
+   "text": "one last order,",
+   "f0": 1734,
+   "f1": 1772
+  },
+  {
+   "text": "stop fighting,",
+   "f0": 1772,
+   "f1": 1803
+  },
+  {
+   "text": "and the soldier",
+   "f0": 1803,
+   "f1": 1817
+  },
+  {
+   "text": "finally laid",
+   "f0": 1817,
+   "f1": 1844
+  },
+  {
+   "text": "down his rifle",
+   "f0": 1844,
+   "f1": 1863
+  },
+  {
+   "text": "One promise",
+   "f0": 1875,
+   "f1": 1893
+  },
+  {
+   "text": "kept him",
+   "f0": 1893,
+   "f1": 1908
+  },
+  {
+   "text": "in that jungle",
+   "f0": 1908,
+   "f1": 1921
+  },
+  {
+   "text": "for twenty-nine years,",
+   "f0": 1921,
+   "f1": 1972
+  },
+  {
+   "text": "and only",
+   "f0": 1972,
+   "f1": 1982
+  },
+  {
+   "text": "the man",
+   "f0": 1982,
+   "f1": 1994
+  },
+  {
+   "text": "who made it",
+   "f0": 1994,
+   "f1": 2011
+  },
+  {
+   "text": "could bring",
+   "f0": 2011,
+   "f1": 2025
+  },
+  {
+   "text": "him home",
+   "f0": 2025,
+   "f1": 2037
+  },
+  {
+   "text": "His name was",
+   "f0": 2062,
+   "f1": 2086
+  },
+  {
+   "text": "Hiroo Onoda",
+   "f0": 2086,
+   "f1": 2113
+  }
+ ]
+}

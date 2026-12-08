@@ -1,0 +1,357 @@
+{
+ "fps": 30,
+ "font": "Montserrat Black",
+ "size": 64,
+ "groups": [
+  {
+   "text": "In 1911,",
+   "f0": 0,
+   "f1": 14
+  },
+  {
+   "text": "a man walked out",
+   "f0": 33,
+   "f1": 57
+  },
+  {
+   "text": "of the Louvre",
+   "f0": 57,
+   "f1": 74
+  },
+  {
+   "text": "with the Mona Lisa",
+   "f0": 74,
+   "f1": 96
+  },
+  {
+   "text": "hidden under his coat,",
+   "f0": 96,
+   "f1": 142
+  },
+  {
+   "text": "and it could have been",
+   "f0": 142,
+   "f1": 162
+  },
+  {
+   "text": "the end of the Mona Lisa",
+   "f0": 162,
+   "f1": 197
+  },
+  {
+   "text": "A man in a white",
+   "f0": 214,
+   "f1": 235
+  },
+  {
+   "text": "work coat,",
+   "f0": 235,
+   "f1": 251
+  },
+  {
+   "text": "dressed just like",
+   "f0": 251,
+   "f1": 277
+  },
+  {
+   "text": "the museum workers,",
+   "f0": 277,
+   "f1": 298
+  },
+  {
+   "text": "lifted the painting",
+   "f0": 298,
+   "f1": 332
+  },
+  {
+   "text": "off the wall,",
+   "f0": 332,
+   "f1": 367
+  },
+  {
+   "text": "but the door",
+   "f0": 367,
+   "f1": 377
+  },
+  {
+   "text": "was locked,",
+   "f0": 377,
+   "f1": 399
+  },
+  {
+   "text": "so a passing worker",
+   "f0": 399,
+   "f1": 423
+  },
+  {
+   "text": "simply opened it",
+   "f0": 423,
+   "f1": 451
+  },
+  {
+   "text": "for him",
+   "f0": 451,
+   "f1": 470
+  },
+  {
+   "text": "Nobody noticed",
+   "f0": 470,
+   "f1": 484
+  },
+  {
+   "text": "for a whole day,",
+   "f0": 484,
+   "f1": 519
+  },
+  {
+   "text": "until a painter found",
+   "f0": 519,
+   "f1": 555
+  },
+  {
+   "text": "four empty hooks",
+   "f0": 555,
+   "f1": 581
+  },
+  {
+   "text": "on the wall",
+   "f0": 581,
+   "f1": 605
+  },
+  {
+   "text": "The police arrested",
+   "f0": 605,
+   "f1": 623
+  },
+  {
+   "text": "a famous poet",
+   "f0": 623,
+   "f1": 650
+  },
+  {
+   "text": "and even questioned",
+   "f0": 650,
+   "f1": 678
+  },
+  {
+   "text": "a young Pablo Picasso,",
+   "f0": 678,
+   "f1": 712
+  },
+  {
+   "text": "and for two years",
+   "f0": 727,
+   "f1": 749
+  },
+  {
+   "text": "the trail went cold",
+   "f0": 749,
+   "f1": 794
+  },
+  {
+   "text": "All that time,",
+   "f0": 794,
+   "f1": 821
+  },
+  {
+   "text": "the painting was",
+   "f0": 821,
+   "f1": 839
+  },
+  {
+   "text": "in a tiny room",
+   "f0": 839,
+   "f1": 864
+  },
+  {
+   "text": "in Paris,",
+   "f0": 864,
+   "f1": 889
+  },
+  {
+   "text": "hidden in a trunk",
+   "f0": 889,
+   "f1": 910
+  },
+  {
+   "text": "with a false bottom",
+   "f0": 910,
+   "f1": 937
+  },
+  {
+   "text": "In 1913",
+   "f0": 954,
+   "f1": 978
+  },
+  {
+   "text": "he took it to Florence",
+   "f0": 978,
+   "f1": 1009
+  },
+  {
+   "text": "to sell it,",
+   "f0": 1009,
+   "f1": 1033
+  },
+  {
+   "text": "but the art dealer",
+   "f0": 1033,
+   "f1": 1050
+  },
+  {
+   "text": "brought a museum",
+   "f0": 1050,
+   "f1": 1070
+  },
+  {
+   "text": "director,",
+   "f0": 1070,
+   "f1": 1087
+  },
+  {
+   "text": "and a few hours later",
+   "f0": 1101,
+   "f1": 1128
+  },
+  {
+   "text": "the police knocked",
+   "f0": 1128,
+   "f1": 1155
+  },
+  {
+   "text": "on his door",
+   "f0": 1155,
+   "f1": 1173
+  },
+  {
+   "text": "and the thief served",
+   "f0": 1188,
+   "f1": 1207
+  },
+  {
+   "text": "only seven months",
+   "f0": 1207,
+   "f1": 1240
+  },
+  {
+   "text": "Before the theft,",
+   "f0": 1257,
+   "f1": 1285
+  },
+  {
+   "text": "most visitors walked",
+   "f0": 1285,
+   "f1": 1311
+  },
+  {
+   "text": "right past it,",
+   "f0": 1311,
+   "f1": 1341
+  },
+  {
+   "text": "but for two years",
+   "f0": 1341,
+   "f1": 1368
+  },
+  {
+   "text": "it was in newspapers",
+   "f0": 1368,
+   "f1": 1391
+  },
+  {
+   "text": "all over the world,",
+   "f0": 1391,
+   "f1": 1432
+  },
+  {
+   "text": "It came back",
+   "f0": 1444,
+   "f1": 1460
+  },
+  {
+   "text": "as the most famous",
+   "f0": 1460,
+   "f1": 1486
+  },
+  {
+   "text": "painting on Earth,",
+   "f0": 1486,
+   "f1": 1528
+  },
+  {
+   "text": "so it wasn't the end,",
+   "f0": 1528,
+   "f1": 1564
+  },
+  {
+   "text": "it was the beginning",
+   "f0": 1564,
+   "f1": 1584
+  },
+  {
+   "text": "and the man",
+   "f0": 1599,
+   "f1": 1610
+  },
+  {
+   "text": "who made it famous?",
+   "f0": 1610,
+   "f1": 1630
+  },
+  {
+   "text": "His name was",
+   "f0": 1643,
+   "f1": 1662
+  },
+  {
+   "text": "Vincenzo Peruggia",
+   "f0": 1662,
+   "f1": 1704
+  },
+  {
+   "text": "Like if you",
+   "f0": 1704,
+   "f1": 1725
+  },
+  {
+   "text": "would have kept it,",
+   "f0": 1725,
+   "f1": 1747
+  },
+  {
+   "text": "and subscribe",
+   "f0": 1747,
+   "f1": 1772
+  },
+  {
+   "text": "Wait",
+   "f0": 1803,
+   "f1": 1816
+  },
+  {
+   "text": "in 2025,",
+   "f0": 1816,
+   "f1": 1857
+  },
+  {
+   "text": "the Louvre",
+   "f0": 1870,
+   "f1": 1881
+  },
+  {
+   "text": "was robbed again,",
+   "f0": 1881,
+   "f1": 1904
+  },
+  {
+   "text": "in just",
+   "f0": 1904,
+   "f1": 1921
+  },
+  {
+   "text": "seven minutes",
+   "f0": 1921,
+   "f1": 1945
+  }
+ ]
+}
